@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: execnb
-  version: "0.3.4"
+  version: "0.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/execnb-${{ version }}.tar.gz
-  sha256: dadb51fca0ce7976279c2290d7fe7e64b116ae5cfa9e6585972e3dea75996c0c
+  sha256: f7a6b0c7873068ee39c73eaaa15666431a8c994046b11c978570d7c03c4135bc
 
 build:
   number: 0
