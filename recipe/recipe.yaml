@@ -27,7 +27,7 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.2.34
+    - fastcore >=2.3.26
     - ipython
 
 tests:
