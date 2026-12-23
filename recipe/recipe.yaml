@@ -29,7 +29,7 @@ requirements:
     - python >=${{ python_min }}
     - fastcore >=2.3.26
     # Remove upper pin later as ipycore changed it's implementation ipycore.interactiveshell later
-    - ipycore >=0.1.0,<0.1.4
+    - ipycore >=0.1.0,<0.1.1
 
 tests:
   - python:
