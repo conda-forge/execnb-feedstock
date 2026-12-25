@@ -27,8 +27,8 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    # Try pinning fastcore.<2.3.27
-    - fastcore >=2.3.26,<2.3.27
+    # Try pinning fastcore.<2.3.29
+    - fastcore >=2.3.26,<2.3.29
     # Remove upper pin later as ipycore changed it's implementation ipycore.interactiveshell later
     - ipycore >=0.1.0,<0.1.1
 
