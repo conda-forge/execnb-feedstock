@@ -28,7 +28,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     # Upper pin needed due to changes in fastcore implementation
-    - fastcore >=2.3.27,<2.3.28
+    - fastcore >=2.3.27,<2.3.29
     - ipycore >=0.1.1
 
 tests:
