@@ -27,7 +27,8 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.27
+    # Upper pin needed due to changes in fastcore implementation
+    - fastcore >=2.3.27,<2.3.28
     - ipycore >=0.1.1
 
 tests:
