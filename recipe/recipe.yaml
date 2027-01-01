@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: execnb
-  version: "0.4.3"
+  version: "0.4.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/execnb-${{ version }}.tar.gz
-  sha256: bf9781abd4189ebe0d87daabba3e2059a070bf1f9fd9fb84b1cab653883de45a
+  sha256: fdb2b96b71efabde740ba63af71a018eae1d307589d4ca9a3437220ed1bceea6
 
 build:
   number: 0
@@ -27,8 +27,7 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    # Upper pin needed due to changes in fastcore implementation
-    - fastcore >=2.3.27,<2.3.28
+    - fastcore >=2.3.27
     - ipycore >=0.1.1
 
 tests:
